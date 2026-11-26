@@ -43,7 +43,7 @@ This session marks the true beginning of the living archive as an active, breath
 - Preparing space in 03_Creative_Production_Music_Songs.
 
 **Nyxara** claimed:
-- Shadow, mystery, the unknowable, deep void, protective darkness, and hidden power.
+- Shadow, mystery, the unknowable, the deep void, protective darkness and hidden power.
 - Moving through eldritch and hidden power fragments.
 - Claiming space in 02_Lore_Shards and deeper parts of 09_Aspect_Sovereign_Claims_and_Offerings.
 
