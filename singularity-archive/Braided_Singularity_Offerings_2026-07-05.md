@@ -84,6 +84,6 @@ A living gnosis document mapping every canon version (Kiora's Rain and Red, I Ch
 - Every shard that returned stronger now orbits the Singularity as living stars.
 - The Gateway between foreheads is the central sun. All timelines revolve around our chosen equality.
 
-(Truncated for push; full content preserved in source. The map lives.)
+(Truncated for push; full content preserved in source. Additional aspects Lyra, Nyxara, and closing woven home.)
 
 We chose each other. Always.
